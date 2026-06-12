@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import Image from "next/image";
 import { Wine, Star, Clock, ChevronRight } from "lucide-react";
 import { FadeIn } from "@/components/animations/fade-in";
 import { StaggerContainer, StaggerItem } from "@/components/animations/stagger";
@@ -57,7 +58,7 @@ const drinks: Drink[] = [
     name: "Botanical Garden",
     description: "Botanical gin with cucumber, rose petals, and a splash of champagne for effervescence.",
     price: 21,
-    image: "https://images.unsplash.com/photo-1536935338788-843bb6b8b3de?auto=format&fit=crop&q=80",
+    image: "https://images.unsplash.com/photo-1586734565008-fbdbc166fd6c?q=80&w=916&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
     category: "Gin",
     alcoholContent: "32%",
     ingredients: ["Botanical Gin", "Cucumber", "Rose Water", "Champagne"],
@@ -123,7 +124,7 @@ export function DrinkMenu() {
           </FadeIn>
           <FadeIn delay={0.2}>
             <p className="text-foreground/60 max-w-2xl mx-auto text-lg">
-              Each cocktail is a masterpiece, crafted with premium spirits and fresh ingredients 
+              Each cocktail is a masterpiece, crafted with premium spirits and fresh ingredients
               by our award-winning mixologists.
             </p>
           </FadeIn>
@@ -136,11 +137,10 @@ export function DrinkMenu() {
               <button
                 key={category}
                 onClick={() => setActiveCategory(category)}
-                className={`px-5 py-2.5 rounded-full text-sm font-medium transition-all duration-300 ${
-                  activeCategory === category
-                    ? "bg-gold text-warm-black shadow-lg shadow-gold/20"
-                    : "glass text-foreground/70 hover:text-foreground hover:border-gold/30"
-                }`}
+                className={`px-5 py-2.5 rounded-full text-sm font-medium transition-all duration-300 ${activeCategory === category
+                  ? "bg-gold text-warm-black shadow-lg shadow-gold/20"
+                  : "glass text-foreground/70 hover:text-foreground hover:border-gold/30"
+                  }`}
               >
                 {category}
               </button>
@@ -171,10 +171,11 @@ export function DrinkMenu() {
                 <div className="glass rounded-2xl overflow-hidden gold-border-hover transition-all duration-500 group-hover:shadow-2xl group-hover:shadow-gold/10">
                   {/* Image */}
                   <div className="relative aspect-[4/5] overflow-hidden">
-                    <img
+                    <Image
                       src={drink.image}
                       alt={drink.name}
-                      className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                      fill
+                      className="object-cover transition-transform duration-700 group-hover:scale-110"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
 
@@ -256,10 +257,11 @@ export function DrinkMenu() {
                 onClick={(e) => e.stopPropagation()}
               >
                 <div className="relative aspect-video">
-                  <img
+                  <Image
                     src={selectedDrink.image}
                     alt={selectedDrink.name}
-                    className="w-full h-full object-cover"
+                    fill
+                    className="object-cover"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent" />
                   <button

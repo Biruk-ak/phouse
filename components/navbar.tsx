@@ -10,11 +10,11 @@ const navItems = [
   { label: "Home", href: "#hero" },
   { label: "About", href: "#about" },
   { label: "Drinks", href: "#drinks" },
-  { label: "Menu", href: "#menu" },
-  { label: "Events", href: "#events" },
+  // { label: "Menu", href: "#menu" },
+  // { label: "Events", href: "#events" },
   { label: "Gallery", href: "#gallery" },
-  { label: "Reserve", href: "#reservation" },
-  { label: "Contact", href: "#location" },
+  // { label: "Reserve", href: "#reservation" },
+  // { label: "Contact", href: "#location" },
 ];
 
 export function Navbar() {
@@ -83,7 +83,7 @@ export function Navbar() {
               </div>
               <div className="flex flex-col">
                 <span className="font-serif text-xl font-bold text-gold tracking-wide">
-                  The Crown
+                  The whisper
                 </span>
                 <span className="text-[10px] text-gold/60 tracking-[0.3em] uppercase">
                   Pub & Lounge
@@ -119,21 +119,21 @@ export function Navbar() {
             {/* CTA Buttons */}
             <div className="hidden lg:flex items-center gap-3">
               <Button
-                variant="ghost"
+                variant="gold"
                 size="sm"
-                className="text-gold/80 hover:text-gold"
+                // className="text-gold/80 hover:text-gold"
                 onClick={() => scrollToSection("#location")}
               >
                 <Phone className="h-4 w-4 mr-2" />
                 Contact
               </Button>
-              <Button
+              {/* <Button
                 variant="gold"
                 size="sm"
                 onClick={() => scrollToSection("#reservation")}
               >
                 Reserve Table
-              </Button>
+              </Button> */}
             </div>
 
             {/* Mobile Menu Button */}

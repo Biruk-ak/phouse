@@ -19,8 +19,8 @@ export default function Home() {
       <HeroSection />
       <AboutSection />
       <DrinkMenu />
-      <FoodMenu />
-      <EventsSection />
+      {/* <FoodMenu /> */}
+      {/* <EventsSection /> */}
       <GallerySection />
       <ReservationForm />
       <TestimonialsSection />

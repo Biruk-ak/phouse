@@ -34,12 +34,12 @@ export function LocationSection() {
           </FadeIn>
           <FadeIn delay={0.1}>
             <h2 className="font-serif text-4xl sm:text-5xl font-bold text-foreground mt-4 mb-6">
-              Visit <span className="text-gold-gradient">The Crown</span>
+              Visit <span className="text-gold-gradient">The Whisper</span>
             </h2>
           </FadeIn>
           <FadeIn delay={0.2}>
             <p className="text-foreground/60 max-w-2xl mx-auto text-lg">
-              Located in the heart of downtown, we&apos;re easy to find and hard to forget. 
+              Located in the heart of downtown, we&apos;re easy to find and hard to forget.
               Come experience the magic for yourself.
             </p>
           </FadeIn>

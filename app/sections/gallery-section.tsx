@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import Image from "next/image";
 import { X, ZoomIn, ChevronLeft, ChevronRight } from "lucide-react";
 import { FadeIn } from "@/components/animations/fade-in";
 import type { GalleryImage } from "@/types";
@@ -171,10 +172,11 @@ export function GallerySection() {
                   className="relative group cursor-pointer overflow-hidden rounded-xl"
                   onClick={() => openLightbox(image, index)}
                 >
-                  <img
+                  <Image
                     src={image.src}
                     alt={image.alt}
-                    className="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-110"
+                    fill
+                    className="object-cover transition-transform duration-700 group-hover:scale-110"
                   />
                   <div className="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition-all duration-300" />
 
@@ -248,10 +250,11 @@ export function GallerySection() {
               className="max-w-5xl max-h-[80vh] mx-4"
               onClick={(e) => e.stopPropagation()}
             >
-              <img
+              <Image
                 src={lightboxImage.src}
                 alt={lightboxImage.alt}
-                className="w-full h-full object-contain rounded-2xl"
+                fill
+                className="object-contain rounded-2xl"
               />
               <p className="text-center text-foreground/70 mt-4 text-lg">
                 {lightboxImage.alt}

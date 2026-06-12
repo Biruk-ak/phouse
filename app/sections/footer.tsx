@@ -11,10 +11,10 @@ const quickLinks = [
   { label: "Home", href: "#hero" },
   { label: "About Us", href: "#about" },
   { label: "Drinks Menu", href: "#drinks" },
-  { label: "Food Menu", href: "#menu" },
-  { label: "Events", href: "#events" },
+  // { label: "Food Menu", href: "#menu" },
+  // { label: "Events", href: "#events" },
   { label: "Gallery", href: "#gallery" },
-  { label: "Reservations", href: "#reservation" },
+  // { label: "Reservations", href: "#reservation" },
   { label: "Contact", href: "#location" },
 ];
 
@@ -47,7 +47,7 @@ export function Footer() {
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Newsletter */}
-        <FadeIn>
+        {/* <FadeIn>
           <div className="glass rounded-3xl p-8 md:p-12 mb-16 text-center relative overflow-hidden">
             <div className="absolute top-0 right-0 w-64 h-64 bg-gold/10 rounded-full blur-[100px]" />
             <div className="relative z-10">
@@ -74,7 +74,7 @@ export function Footer() {
               </p>
             </div>
           </div>
-        </FadeIn>
+        </FadeIn> */}
 
         {/* Main Footer Content */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
@@ -84,15 +84,15 @@ export function Footer() {
               <div className="flex items-center gap-3 mb-6">
                 <Wine className="h-8 w-8 text-gold" />
                 <div>
-                  <span className="font-serif text-xl font-bold text-gold">The Crown</span>
+                  <span className="font-serif text-xl font-bold text-gold">The Whisper</span>
                   <span className="block text-[10px] text-gold/60 tracking-[0.3em] uppercase">
                     Pub & Lounge
                   </span>
                 </div>
               </div>
               <p className="text-foreground/50 text-sm leading-relaxed mb-6">
-                Where artisanal cocktails meet electric atmosphere. 
-                Experience the perfect blend of sophistication and revelry 
+                Where artisanal cocktails meet electric atmosphere.
+                Experience the perfect blend of sophistication and revelry
                 in the heart of the city.
               </p>
               <div className="flex gap-3">
@@ -173,7 +173,7 @@ export function Footer() {
                 </div>
                 <div className="text-sm">
                   <div className="text-foreground/50 mb-1">Email</div>
-                  <div className="text-foreground">hello@thecrown.pub</div>
+                  <div className="text-foreground">hello@thewhisper.pub</div>
                 </div>
               </div>
             </div>
@@ -185,7 +185,7 @@ export function Footer() {
         {/* Bottom Bar */}
         <div className="flex flex-col md:flex-row items-center justify-between gap-4">
           <div className="text-sm text-foreground/40 text-center md:text-left">
-            © 2026 The Crown Pub House. All rights reserved.
+            © 2026 The Whisper   Pub House. All rights reserved.
           </div>
           <div className="flex items-center gap-6 text-sm text-foreground/40">
             <button className="hover:text-gold transition-colors">Privacy Policy</button>

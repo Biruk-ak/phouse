@@ -43,7 +43,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${inter.variable} ${playfair.variable} scroll-smooth`}>
-      <body className="bg-background text-foreground antialiased overflow-x-hidden">
+      <body className="bg-background text-foreground antialiased overflow-x-hidden" suppressHydrationWarning>
         {children}
       </body>
     </html>

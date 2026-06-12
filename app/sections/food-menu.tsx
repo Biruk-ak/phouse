@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import Image from "next/image";
 import { ChefHat, Flame, Leaf, Star, Clock, Wine } from "lucide-react";
 import { FadeIn } from "@/components/animations/fade-in";
 import { Badge } from "@/components/ui/badge";
@@ -186,10 +187,11 @@ export function FoodMenu() {
                           <div className="glass rounded-2xl p-5 flex gap-5 gold-border-hover transition-all duration-300 hover:shadow-xl hover:shadow-gold/5">
                             {/* Image */}
                             <div className="relative w-24 h-24 sm:w-32 sm:h-32 rounded-xl overflow-hidden flex-shrink-0">
-                              <img
+                              <Image
                                 src={item.image}
                                 alt={item.name}
-                                className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                                fill
+                                className="object-cover transition-transform duration-500 group-hover:scale-110"
                               />
                               {item.chefRecommended && (
                                 <div className="absolute top-2 left-2">

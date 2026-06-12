@@ -2,16 +2,17 @@
 
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
+import Image from "next/image";
 import { Award, Users, Wine, Calendar } from "lucide-react";
 import { FadeIn } from "@/components/animations/fade-in";
 import { StaggerContainer, StaggerItem } from "@/components/animations/stagger";
 import { Counter } from "@/components/animations/counter";
 
 const stats = [
-  { icon: Calendar, value: 15, suffix: "+", label: "Years Experience" },
-  { icon: Wine, value: 50, suffix: "+", label: "Signature Cocktails" },
+  { icon: Calendar, value: 1, suffix: "+", label: "Years Experience" },
+  { icon: Wine, value: 25, suffix: "+", label: "Signature Cocktails" },
   { icon: Users, value: 50000, suffix: "+", label: "Happy Customers" },
-  { icon: Award, value: 200, suffix: "+", label: "Live Events" },
+  // { icon: Award, value: 200, suffix: "+", label: "Live Events" },
 ];
 
 export function AboutSection() {
@@ -32,10 +33,11 @@ export function AboutSection() {
                 whileHover={{ scale: 1.02 }}
                 className="relative aspect-[3/4] rounded-2xl overflow-hidden"
               >
-                <img
+                <Image
                   src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&q=80"
                   alt="Pub interior"
-                  className="w-full h-full object-cover"
+                  fill
+                  className="object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
               </motion.div>
@@ -44,10 +46,11 @@ export function AboutSection() {
                   whileHover={{ scale: 1.02 }}
                   className="relative aspect-square rounded-2xl overflow-hidden"
                 >
-                  <img
+                  <Image
                     src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&q=80"
                     alt="Cocktail preparation"
-                    className="w-full h-full object-cover"
+                    fill
+                    className="object-cover"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
                 </motion.div>
@@ -55,10 +58,11 @@ export function AboutSection() {
                   whileHover={{ scale: 1.02 }}
                   className="relative aspect-square rounded-2xl overflow-hidden"
                 >
-                  <img
+                  <Image
                     src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&q=80"
                     alt="Bar atmosphere"
-                    className="w-full h-full object-cover"
+                    fill
+                    className="object-cover"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
                 </motion.div>
@@ -75,7 +79,7 @@ export function AboutSection() {
             >
               <div className="text-center">
                 <div className="font-serif text-4xl font-bold text-gold">15+</div>
-                <div className="text-sm text-foreground/70 mt-1">Years of<br/>Excellence</div>
+                <div className="text-sm text-foreground/70 mt-1">Years of<br />Excellence</div>
               </div>
             </motion.div>
           </FadeIn>
@@ -97,23 +101,23 @@ export function AboutSection() {
 
             <FadeIn delay={0.2}>
               <p className="text-foreground/70 text-lg leading-relaxed mb-6">
-                Founded in 2010, The Crown Pub House has evolved from a humble neighborhood 
-                bar into one of the city&apos;s most celebrated cocktail destinations. Our 
-                passion for mixology and commitment to excellence has earned us recognition 
+                Founded in 2010, The Crown Pub House has evolved from a humble neighborhood
+                bar into one of the city&apos;s most celebrated cocktail destinations. Our
+                passion for mixology and commitment to excellence has earned us recognition
                 among the world&apos;s finest establishments.
               </p>
             </FadeIn>
 
             <FadeIn delay={0.3}>
               <p className="text-foreground/60 leading-relaxed mb-8">
-                Our master mixologists craft each drink with precision and artistry, using 
-                only the finest spirits, fresh ingredients, and house-made syrups. Every 
-                cocktail is a masterpiece, designed to tantalize your palate and elevate 
+                Our master mixologists craft each drink with precision and artistry, using
+                only the finest spirits, fresh ingredients, and house-made syrups. Every
+                cocktail is a masterpiece, designed to tantalize your palate and elevate
                 your evening.
               </p>
             </FadeIn>
 
-            <FadeIn delay={0.4}>
+            {/* <FadeIn delay={0.4}>
               <div className="flex items-center gap-4 mb-10">
                 <div className="h-12 w-12 rounded-full bg-gold/10 flex items-center justify-center">
                   <Award className="h-6 w-6 text-gold" />
@@ -123,7 +127,7 @@ export function AboutSection() {
                   <div className="text-sm text-foreground/50">World Class Spirits 2024</div>
                 </div>
               </div>
-            </FadeIn>
+            </FadeIn> */}
 
             {/* Stats */}
             <div ref={ref}>

@@ -90,17 +90,7 @@ export function HeroSection() {
         className="relative z-10 text-center px-4 max-w-5xl mx-auto"
       >
         {/* Overline */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.2 }}
-          className="mb-6"
-        >
-          <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass text-gold text-sm tracking-[0.2em] uppercase">
-            <span className="w-2 h-2 rounded-full bg-gold animate-pulse" />
-            Est. 2015 — Premium Experience
-          </span>
-        </motion.div>
+
 
         {/* Main Headline */}
         <motion.h1
@@ -127,7 +117,7 @@ export function HeroSection() {
           transition={{ duration: 0.8, delay: 0.9 }}
           className="text-lg sm:text-xl text-foreground/70 max-w-2xl mx-auto mb-10 leading-relaxed"
         >
-          Step into a world where artisanal cocktails meet electric atmosphere. 
+          Step into a world where artisanal cocktails meet electric atmosphere.
           Experience the perfect blend of sophistication and revelry in the heart of the city.
         </motion.p>
 
@@ -142,9 +132,9 @@ export function HeroSection() {
             variant="gold"
             size="lg"
             className="w-full sm:w-auto text-base px-8 py-6"
-            onClick={() => scrollToSection("#reservation")}
+            onClick={() => scrollToSection("#location")}
           >
-            Reserve a Table
+            Address
           </Button>
           <Button
             variant="outline"
@@ -164,9 +154,9 @@ export function HeroSection() {
           className="mt-16 grid grid-cols-3 gap-8 max-w-lg mx-auto"
         >
           {[
-            { value: "50+", label: "Cocktails" },
-            { value: "15", label: "Years" },
-            { value: "4.9", label: "Rating" },
+            { value: "25+", label: "Cocktails" },
+            { value: "1", label: "Years" },
+            { value: "8.5", label: "Rating" },
           ].map((stat, index) => (
             <motion.div
               key={index}
@@ -191,7 +181,7 @@ export function HeroSection() {
         transition={{ delay: 2 }}
         className="absolute bottom-8 left-1/2 -translate-x-1/2 z-10"
       >
-        <motion.div
+        {/* <motion.div
           animate={{ y: [0, 10, 0] }}
           transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
           className="flex flex-col items-center gap-2 cursor-pointer"
@@ -201,7 +191,7 @@ export function HeroSection() {
             Scroll
           </span>
           <ChevronDown className="h-5 w-5 text-gold/60" />
-        </motion.div>
+        </motion.div> */}
       </motion.div>
 
       {/* Bottom Gradient */}

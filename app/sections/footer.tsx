@@ -192,9 +192,9 @@ export function Footer() {
             <button className="hover:text-gold transition-colors">Terms of Service</button>
             <button className="hover:text-gold transition-colors">Cookie Policy</button>
           </div>
-          <div className="flex items-center gap-1 text-sm text-foreground/40">
+          {/* <div className="flex items-center gap-1 text-sm text-foreground/40">
             Made with <Heart className="h-3 w-3 text-gold fill-gold" /> in New York
-          </div>
+          </div> */}
         </div>
 
         {/* Back to Top */}

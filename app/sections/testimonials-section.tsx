@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect, useCallback } from "react";
+import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import { Star, Quote, ChevronLeft, ChevronRight } from "lucide-react";
 import { FadeIn } from "@/components/animations/fade-in";
@@ -168,10 +169,12 @@ export function TestimonialsSection() {
                       whileHover={{ scale: 1.1 }}
                       className="relative"
                     >
-                      <img
+                      <Image
                         src={current.avatar}
                         alt={current.name}
-                        className="w-16 h-16 rounded-full object-cover border-2 border-gold/30"
+                        width={64}
+                        height={64}
+                        className="rounded-full object-cover border-2 border-gold/30"
                       />
                       <div className="absolute inset-0 rounded-full bg-gold/20 animate-pulse" />
                     </motion.div>

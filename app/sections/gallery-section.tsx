@@ -46,13 +46,13 @@ const galleryImages: GalleryImage[] = [
   },
   {
     id: "7",
-    src: "https://images.unsplash.com/photo-1571266028243-3716f02d2d2e?auto=format&fit=crop&q=80",
+    src: "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&q=80",
     alt: "DJ night",
     category: "events",
   },
   {
     id: "8",
-    src: "https://images.unsplash.com/photo-1527281400683-33e4c5e5d9c7?auto=format&fit=crop&q=80",
+    src: "https://images.unsplash.com/photo-1569529465841-dfecdab7503b?auto=format&fit=crop&q=80",
     alt: "Whiskey collection",
     category: "drinks",
   },
@@ -175,8 +175,9 @@ export function GallerySection() {
                   <Image
                     src={image.src}
                     alt={image.alt}
-                    fill
-                    className="object-cover transition-transform duration-700 group-hover:scale-110"
+                    width={600}
+                    height={400}
+                    className="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-110"
                   />
                   <div className="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition-all duration-300" />
 

@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { MapPin, Clock, Phone, Mail, Instagram, Facebook, Twitter, ExternalLink } from "lucide-react";
 import { FadeIn } from "@/components/animations/fade-in";
@@ -53,10 +54,11 @@ export function LocationSection() {
               className="relative rounded-3xl overflow-hidden glass"
             >
               <div className="aspect-[4/3] relative">
-                <img
+                <Image
                   src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&q=80"
                   alt="The Crown Pub House exterior"
-                  className="w-full h-full object-cover"
+                  fill
+                  className="object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
 
